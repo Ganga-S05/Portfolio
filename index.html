@@ -3,251 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ganga Portfolio</title>
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="Ganga Sukumar — Computer Science Engineering student interested in software development, Java, full-stack technologies and AI-powered applications.">
+  <title>Ganga Sukumar | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="Style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
+  <div class="glow glow-a"></div><div class="glow glow-b"></div>
+  <header class="header" id="top">
+    <a class="brand" href="#home"><span>G</span> ganga<span class="accent">.</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a class="nav-cta" href="#contact">Contact <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </nav>
+  </header>
 
- <header class="navbar">
-  <div class="logo">My-Portfolio</div>
-
-  <!-- Hamburger Icon -->
-  <div class="menu-toggle" id="menu-toggle">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-
-  <nav id="nav-menu">
-    <ul>
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#courses">Courses</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-</header>
-
-  <!-- Home Section -->
-  <section id="home" class="home">
-    <div class="profile-img">
- <img src="Myphoto.jpg" alt="Ganga Profile">
-
-
-
-
-    </div>
-
-    <h2 class="name">Hi, I'm <span>GANGA Sukumar</span></h2>
-    <h3 class="role">Computer Science Student</h3>
-    <h4 class="role2">Full Stack Developer</h4>
-
-    <p class="about-text">
-      I am a Computer Science student eager to learn new technologies and
-      develop real-world web solutions.
-    </p>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="about-section">
-    <h2>About Me</h2>
-    <p>
-      I am Ganga Sukumar, a passionate Computer Science student with a strong
-      interest in Full Stack Development. I enjoy building responsive and
-      user-friendly web applications and continuously improving my technical
-      skills. I am eager to work on real-world projects and grow as a software
-      developer.
-    </p>
-  </section>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<section id="skills" class="skills-section">
-  <h2>My Skills</h2>
-
-  <div class="skills-container">
-
-    <div class="skill">
-      <i class="fa-brands fa-html5 html"></i>
-      <span>HTML</span>
-      <div class="progress">
-        <div class="progress-bar html-bar">90%</div>
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy reveal">
+        <p class="availability"><span></span> Open to learning & opportunities</p>
+        <p class="eyebrow">HELLO, I'M GANGA SUKUMAR</p>
+        <h1>Building ideas<br>into <em>real solutions.</em></h1>
+        <p class="hero-intro">Computer Science Engineering student with an interest in software development, Java, full-stack technologies and AI-powered applications.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right"></i></a><a class="btn secondary" href="#contact">Get in touch</a></div>
+        <div class="socials"><a href="https://github.com/Ganga-S05" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://www.linkedin.com/in/ganga-sukumar-8b48b1346/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a href="mailto:sukumarganga76@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a></div>
       </div>
-    </div>
-
-    <div class="skill">
-      <i class="fa-brands fa-css3-alt css"></i>
-      <span>CSS</span>
-      <div class="progress">
-        <div class="progress-bar css-bar">85%</div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="portrait"><img src="Myphoto.jpg" alt="Ganga Sukumar" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')"><b>GS</b></div>
+        <div class="float-tag tag-one"><i class="fa-solid fa-code"></i> Problem solver</div><div class="float-tag tag-two"><i class="fa-solid fa-wand-magic-sparkles"></i> AI enthusiast</div>
+        <p class="hero-caption">B.E. COMPUTER SCIENCE · 2024–2028</p>
       </div>
-    </div>
+      <a class="scroll" href="#about">↓ &nbsp; Scroll to explore</a>
+    </section>
 
-    <div class="skill">
-      <i class="fa-brands fa-js js"></i>
-      <span>JavaScript</span>
-      <div class="progress">
-        <div class="progress-bar js-bar">75%</div>
+    <section class="section muted" id="about"><div class="wrap">
+      <div class="section-head reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind. <em>Practical builder.</em></h2></div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="lead">I'm a Computer Science Engineering student at St. Joseph's Institute of Technology, Chennai.</p>
+          <p>I enjoy turning ideas into useful applications and exploring how software works behind the scenes. My learning journey spans Java, problem-solving, databases, web development and generative AI.</p>
+          <p>I've learned through internships and hands-on projects, including an AI-powered coding assistant developed during my experience at Zoho. I'm continuously strengthening my fundamentals and growing as a software developer.</p>
+          <a class="inline-link" href="https://github.com/Ganga-S05" target="_blank" rel="noopener">Explore my GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <div class="highlights reveal">
+          <article><i class="fa-solid fa-graduation-cap"></i><div><b>Computer Science</b><small>B.E. · 2024–2028</small></div></article>
+          <article><i class="fa-solid fa-laptop-code"></i><div><b>Software development</b><small>Java · Web · APIs</small></div></article>
+          <article><i class="fa-solid fa-brain"></i><div><b>Always learning</b><small>DSA · AI · Databases</small></div></article>
+        </div>
       </div>
-    </div>
+    </div></section>
 
-    <div class="skill">
-      <i class="fa-brands fa-java java"></i>
-      <span>Java</span>
-      <div class="progress">
-        <div class="progress-bar java-bar">70%</div>
+    <section class="section" id="skills"><div class="wrap">
+      <div class="section-head reveal"><p class="eyebrow">WHAT I WORK WITH</p><h2>My <em>toolkit.</em></h2><p class="muted-copy">Technologies and tools I've worked with through coursework, practice and projects.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><i class="fa-brands fa-java"></i><h3>Programming</h3><div class="tags"><span>Java</span><span>C</span><span>Python</span></div></article>
+        <article class="skill-card reveal"><i class="fa-solid fa-globe"></i><h3>Web development</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React basics</span></div></article>
+        <article class="skill-card reveal"><i class="fa-solid fa-database"></i><h3>Backend & data</h3><div class="tags"><span>SQL</span><span>MySQL</span><span>Spring Boot</span><span>REST APIs</span></div></article>
+        <article class="skill-card reveal"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Tools & AI</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Gemini API</span><span>RAG</span><span>LanceDB</span></div></article>
       </div>
-    </div>
+      <p class="skill-note"><i class="fa-regular fa-circle-check"></i> Skill levels vary; I'm actively building depth through hands-on practice.</p>
+    </div></section>
 
-    <div class="skill">
-      <i class="fa-solid fa-c c"></i>
-      <span>C</span>
-      <div class="progress">
-        <div class="progress-bar c-bar">65%</div>
+    <section class="section muted" id="experience"><div class="wrap">
+      <div class="section-head reveal"><p class="eyebrow">WHERE I'VE LEARNED</p><h2>Internship <em>experience.</em></h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><time>MAY — JUL 2026</time><div class="timeline-card"><span>INTERNSHIP</span><h3>Software Development Intern</h3><h4>Zoho Corporation</h4><p>Worked on an AI-powered coding assistant for Visual Studio Code, exploring retrieval-augmented generation, document indexing and AI-assisted coding workflows.</p><div class="tags"><span>TypeScript</span><span>Gemini API</span><span>RAG</span><span>LanceDB</span><span>VS Code API</span></div></div></article>
+        <article class="timeline-item reveal"><time>DEC 2025</time><div class="timeline-card"><span>INTERNSHIP</span><h3>Full Stack Development Intern</h3><h4>Big Bucks Innovation</h4><p>Gained practical exposure to full-stack development and application-building workflows.</p></div></article>
+        <article class="timeline-item reveal"><time>JUN 2025</time><div class="timeline-card"><span>INTERNSHIP</span><h3>Java Intern</h3><h4>Hummingbird</h4><p>Completed a short Java internship focused on programming fundamentals and practical learning.</p><div class="tags"><span>Java</span><span>Programming fundamentals</span></div></div></article>
       </div>
-    </div>
-    <div class="skill">
-      <i class="fa-brands fa-github github"></i>
-      <span>GitHub</span>
-      <div class="progress">
-        <div class="progress-bar github-bar">75%</div>
+    </div></section>
+
+    <section class="section" id="projects"><div class="wrap">
+      <div class="section-head reveal"><p class="eyebrow">SELECTED WORK</p><h2>Things I've <em>built.</em></h2><p class="muted-copy">Projects that reflect what I've been learning and building.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured reveal"><div class="project-visual visual-ai"><i class="fa-solid fa-code"></i><span>01 / FEATURED</span></div><div class="project-body"><p class="eyebrow">AI · DEVELOPER TOOLING</p><h3>AI-Powered Coding Assistant</h3><p>A Visual Studio Code extension that uses Gemini and a RAG-based workflow to answer coding questions using indexed project documents, with tools for assisted file operations.</p><div class="tags"><span>TypeScript</span><span>Gemini API</span><span>RAG</span><span>LanceDB</span></div><a class="project-link" href="https://marketplace.visualstudio.com/items?itemName=GangaS05.ganga-zoho-ai-coding-assistant" target="_blank" rel="noopener">View on Marketplace <i class="fa-solid fa-arrow-right"></i></a><a class="sub-link" href="https://github.com/Ganga-S05/Zoho-Internship-Project" target="_blank" rel="noopener">Source code on GitHub</a></div></article>
+        <article class="project-card reveal"><div class="project-visual visual-library"><i class="fa-solid fa-book-open"></i><span>02</span></div><div class="project-body"><p class="eyebrow">BACKEND · DATABASE</p><h3>Library Management System</h3><p>A library management application built with Spring Boot and MySQL, with REST API testing using Postman.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>Postman</span></div><a class="project-link" href="https://github.com/Ganga-S05/library-management-system" target="_blank" rel="noopener">View project <i class="fa-solid fa-arrow-right"></i></a><a class="sub-link" href="http://13.235.12.72:8081/" target="_blank" rel="noopener">Open deployed application</a></div></article>
+        <article class="project-card reveal"><div class="project-visual visual-java"><i class="fa-brands fa-java"></i><span>03</span></div><div class="project-body"><p class="eyebrow">PROGRAMMING · PRACTICE</p><h3>Java Programming</h3><p>A collection of Java programs and problem-solving practice covering core programming concepts and data structures.</p><div class="tags"><span>Java</span><span>OOP</span><span>DSA</span></div><a class="project-link" href="https://github.com/Ganga-S05/Java-Programming-" target="_blank" rel="noopener">Explore repository <i class="fa-solid fa-arrow-right"></i></a></div></article>
+        <article class="project-card reveal"><div class="project-visual visual-web"><i class="fa-solid fa-list-check"></i><span>04</span></div><div class="project-body"><p class="eyebrow">FRONTEND · WEB</p><h3>To-Do List</h3><p>A simple task management application to add, manage and track everyday tasks.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/Ganga-S05/To-Do-List" target="_blank" rel="noopener">Explore repository <i class="fa-solid fa-arrow-right"></i></a></div></article>
       </div>
-    </div>
+    </div></section>
 
-  </div>
-</section>
-<section id="projects" class="projects-section">
-  <h2>My Projects</h2>
+    <section class="section muted" id="education"><div class="wrap">
+      <div class="section-head reveal"><p class="eyebrow">MY FOUNDATION</p><h2>Education & <em>certifications.</em></h2></div>
+      <div class="education-grid">
+        <article class="education-card reveal"><i class="fa-solid fa-building-columns"></i><p class="eyebrow">2024 — 2028</p><h3>B.E. Computer Science and Engineering</h3><p>St. Joseph's Institute of Technology</p><small>Chennai, Tamil Nadu</small></article>
+        <article class="education-card reveal"><i class="fa-solid fa-school"></i><p class="eyebrow">HIGHER SECONDARY</p><h3>Bio-Maths</h3><p>Sri Bharathidasan Matric Higher Secondary School</p><small>Mannargudi, Tamil Nadu</small></article>
+      </div>
+      <div class="certifications reveal"><h3><i class="fa-solid fa-award"></i> Certifications & achievements</h3><div class="cert-grid">
+        <p><b>NPTEL — DBMS</b><small>Elite · 72%</small></p><p><b>NPTEL — Python for Data Science</b><small>Elite</small></p><p><b>Oracle AI Foundations Associate</b><small>Oracle</small></p><p><b>WCC Coding Competition</b><small>1st Place</small></p><p><b>SparkSync — Door Alarm Project</b><small>3rd Place</small></p>
+      </div></div>
+    </div></section>
 
-  <div class="projects-container">
-
-    <!-- Project 1 -->
-    <div class="project-card">
-      <h3>To-Do List</h3>
-      <p>A simple task management app to add, delete, and track daily tasks using JavaScript.</p>
-      <a href="https://github.com/Ganga-S05" target="_blank">View on GitHub</a>
-    </div>
-
-    <!-- Project 2 -->
-    <div class="project-card">
-      <h3>Guess the Number</h3>
-      <p>An interactive JavaScript game where users guess a randomly generated number.</p>
-      <a href="https://github.com/Ganga-S05" target="_blank">View on GitHub</a>
-    </div>
-
-    <!-- Project 3 -->
-    <div class="project-card">
-      <h3>BMI Calculator</h3>
-      <p>A Body Mass Index calculator built using HTML, CSS, and JavaScript.</p>
-      <a href="https://github.com/Ganga-S05" target="_blank">View on GitHub</a>
-    </div>
-
-    <!-- Project 4 -->
-    <div class="project-card">
-      <h3>Personal Portfolio</h3>
-      <p>My personal portfolio website showcasing my skills, projects, and contact details.</p>
-      <a href="https://github.com/Ganga-S05" target="_blank">View on GitHub</a>
-    </div>
-
-  </div>
-</section>
-<section id="education" class="education-section">
-  <h2>Education</h2>
-
-  <div class="education-container">
-
-    <!-- College -->
-    <div class="education-card">
-      <h3>Bachelor of Engineering(B.E)</h3>
-      <span>St. Joseph's Institute of Technology</span>
-      <p>Major: Computer Science Engineering</p>
-    </div>
-
-    <!-- School -->
-    <div class="education-card">
-      <h3>Higher Secondary Education</h3>
-      <span>Sri Bharathidasan Matric Hr Sec School</span>
-      <p>Major: Bio-Maths </p>
-    </div>
-
-  </div>
-</section>
-<section id="courses">
-  <h2 class="section-title">Courses</h2>
-
-  <div class="courses-list">
-
-    <div class="course-item">
-      <h3>Design Thinking – A Primer</h3>
-      <p>NPTEL | IIT Madras</p>
-    </div>
-
-    <div class="course-item">
-      <h3>Python for Data Science </h3>
-      <h3>⭐ Elite</h3>
-      <p>NPTEL | IIT Madras</p>
-    </div>
-
-    <div class="course-item">
-      <h3>Java Programming Fundamentals</h3>
-      <p>Infosys Springboard</p>
-    </div>
-
-    <div class="course-item">
-      <h3>Java Language Features</h3>
-      <p>Infosys Springboard</p>
-    </div>
-
-    <div class="course-item">
-      <h3>Java SE 8 Features</h3>
-      <p>Infosys Springboard</p>
-    </div>
-
-    <div class="course-item">
-      <h3>Java Tools</h3>
-      <p>Infosys Springboard</p>
-    </div>
-
-  </div>
-</section>
-<section id="contact">
-  <h2 class="section-title">Contact</h2>
-
-  <div class="contact-container">
-
-    <p>
-      <i class="fa-solid fa-envelope"></i>
-      <a href="mailto:sukumarganga76@gmail.com">
-        sukumarganga76@gmail.com
-      </a>
-    </p>
-
-    <p>
-      <i class="fa-solid fa-phone"></i>
-      <a href="tel:6383729084">
-        +91 63837 29084
-      </a>
-    </p>
-
-    <p>
-      <i class="fa-brands fa-linkedin"></i>
-      <a href="https://www.linkedin.com/in/ganga-sukumar-8b48b1346?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" 
-         target="_blank">
-        LinkedIn Profile
-      </a>
-    </p>
-
-  </div>
-</section>
-
-
-
+    <section class="contact" id="contact"><div class="wrap reveal"><p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's create something<br><em>meaningful together.</em></h2><p>I'm always open to connecting, learning and discussing ideas in software development.</p><a class="btn primary" href="mailto:sukumarganga76@gmail.com">Say hello <i class="fa-solid fa-paper-plane"></i></a><div class="contact-details"><a href="mailto:sukumarganga76@gmail.com"><i class="fa-regular fa-envelope"></i> sukumarganga76@gmail.com</a><a href="tel:+916383729084"><i class="fa-solid fa-phone"></i> +91 63837 29084</a></div></div></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#top"><span>G</span> ganga<span class="accent">.</span></a><p>Designed & built by Ganga Sukumar · <span id="year"></span></p><div class="footer-social"><a href="https://github.com/Ganga-S05" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://www.linkedin.com/in/ganga-sukumar-8b48b1346/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>
-
-
-
-
-
-
